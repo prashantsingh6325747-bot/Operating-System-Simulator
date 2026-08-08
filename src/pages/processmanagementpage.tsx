@@ -2,7 +2,7 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { GitBranch, Play, Copy, Server, Cpu, HardDrive, ChevronDown, ChevronUp, ArrowRight, ArrowDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import ProcessStateDiagram from "@/components/ProcessStateDiagram";
+import ProcessStateDiagram from "@/components/processstatediagram";
 
 /* ───── fork() simulation ───── */
 const forkSteps = [
